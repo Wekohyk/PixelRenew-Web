@@ -100,10 +100,7 @@ const emit = defineEmits<Emits>();
 
 const mainElement = ref();
 
-const navigatorOpacity = ref(1);
-
 const handleScroll = () => {
-  navigatorOpacity.value = Math.min(1, mainElement.value.scrollTop / 64);
   emit('scroll', mainElement.value.scrollTop);
 };
 
