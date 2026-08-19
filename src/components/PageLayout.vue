@@ -19,11 +19,7 @@
           <div class="flex items-center mt-1" v-if="!hideBack" @click="back">
             <div class="relative">
               <img
-                :src="
-                  backBtnDeepShallowMode
-                    ? '/backButton_dark.png'
-                    : '/backButton_light.png'
-                "
+                :src="backBtnDeepShallowMode ? '/backButton_dark.png' : '/backButton_light.png'"
                 alt=""
                 :style="{
                   width: goBackWidth,
@@ -34,9 +30,7 @@
           </div>
           <slot name="navigationBarLeading"></slot>
         </div>
-        <div
-          class="adapt-top-0 left-0 w-full flex-shrink flex items-center justify-center text-18 font-semibold"
-        >
+        <div class="adapt-top-0 left-0 w-full flex-shrink flex items-center justify-center text-18 font-semibold">
           <slot name="navigationBarCenter">
             <div v-if="pageTitle" class="h-44 flex items-center justify-center">
               {{ pageTitle }}
@@ -56,11 +50,7 @@
       :style="{ overflowY: scrollable ? 'scroll' : 'hidden' }"
       @scroll="handleScroll"
     >
-      <div
-        class="fixed left-0 z-50 adapt-top-44 bottom-0"
-        style="width: 15pt"
-        @touchmove.passive.prevent
-      ></div>
+      <div class="fixed left-0 z-50 adapt-top-44 bottom-0" style="width: 15pt" @touchmove.passive.prevent></div>
       <slot></slot>
     </main>
   </div>

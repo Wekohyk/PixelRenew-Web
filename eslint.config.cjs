@@ -1,13 +1,11 @@
-const { defineConfig } = require('eslint/config');
-
-const globals = require('globals');
-const parser = require('vue-eslint-parser');
-const vue = require('eslint-plugin-vue');
-const typescriptEslint = require('@typescript-eslint/eslint-plugin');
-const prettier = require('eslint-plugin-prettier');
-const js = require('@eslint/js');
-
-const { FlatCompat } = require('@eslint/eslintrc');
+import { defineConfig } from 'eslint/config';
+import { FlatCompat } from '@eslint/eslintrc';
+import globals from 'globals';
+import parser from 'vue-eslint-parser';
+import vue from 'eslint-plugin-vue';
+import typescriptEslint from '@typescript-eslint/eslint-plugin';
+import prettier from 'eslint-plugin-prettier';
+import js from '@eslint/js';
 
 const compat = new FlatCompat({
   baseDirectory: __dirname,
